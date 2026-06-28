@@ -1,0 +1,16 @@
+{
+  "requests": 3000,
+  "coalescable_requests": 2692,
+  "baseline_decode_tokens": 400995,
+  "coalesced_decode_tokens": 184253,
+  "token_savings_pct": 54.05104801805509,
+  "baseline_generations": 3000,
+  "coalesced_generations": 1292,
+  "redundant_generations_removed": 1708,
+  "attach_count": 1708,
+  "cache_count": 0,
+  "passthrough_count": 308,
+  "baseline_mean_ttft_ms": 80.0,
+  "coalesced_mean_ttft_ms": 35.623350395796756,
+  "ttft_reduction_pct": 55.470812005254054
+}
